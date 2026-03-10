@@ -1,0 +1,111 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+# -------------------------
+# Virtual environments
+# -------------------------
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# -------------------------
+# Environment / secrets
+# -------------------------
+.env
+.env.*
+*.env
+*.key
+*.pem
+token.json
+
+# -------------------------
+# FastAPI / Uvicorn
+# -------------------------
+*.log
+logs/
+uvicorn.log
+
+# -------------------------
+# Build / packaging
+# -------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+wheelhouse/
+
+# -------------------------
+# Jupyter
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -------------------------
+# IDEs / editors
+# -------------------------
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# -------------------------
+# Coverage
+# -------------------------
+.coverage
+htmlcov/
+coverage.xml
+
+# -------------------------
+# Node / frontend
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -------------------------
+# Local data / temp
+# -------------------------
+tmp/
+temp/
+*.sqlite3
+*.db
+
+# -------------------------
+# ML / model artifacts
+# -------------------------
+*.pkl
+*.joblib
+*.safetensors
+*.bin
+
+
+# -------------------------
+# Optional: keep large trained models out of git
+# -------------------------
+header_spoofing/models/
+url_threat_detection/models/
+
+**/model.safetensors
